@@ -11,20 +11,20 @@ no passwords, no backend code.
 
 ## Publish it
 
-Create a **public** GitHub repo (proposed name `mihwar-vpn-releases`, owner
-`mihwarlabs`) and push exactly these files:
+Create a **public** GitHub repo (name `mihwar-vpn-releases`, owner
+`ayuob77`) and push exactly these files:
 
 ```bash
 cd releases-public
 git init
 git add mihwar-vpn-v1.0.0-release.apk version.json README.md
 git commit -m "Mihwar VPN v1.0.0"
-git remote add origin https://github.com/mihwarlabs/mihwar-vpn-releases.git
+git remote add origin https://github.com/ayuob77/mihwar-vpn-releases.git
 git push -u origin main
 ```
 
 The app reads
-`https://raw.githubusercontent.com/mihwarlabs/mihwar-vpn-releases/main/version.json`
+`https://raw.githubusercontent.com/ayuob77/mihwar-vpn-releases/main/version.json`
 (`AppConfig.versionJsonUrl`) and the landing page + the Worker's download
 counter point at `https://api.mihwarlabs.com/api/download?version=1.0.0`,
 which redirects to the GitHub release asset. If the repo owner/name differ,
